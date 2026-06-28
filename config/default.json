@@ -1,0 +1,98 @@
+{
+    "server": {
+        "debug_level": "info",
+      
+        "redis":{
+            "host":"taskheaven-db-cluster.ce29gutc7ch6.us-west-2.rds.amazonaws.com",
+            "pwd":""
+        }
+    },
+
+    "PORT":3000,
+    "adminEmail":"prince@code-brew.com",
+
+    "appConfigInfo":{
+        "API_ID": ""
+    },
+
+    "dbSettings": {
+
+        "mongoConnString": {
+            "NAME": "mongodb+srv://ajay123:ajay123@cluster0.akduoio.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+            "DB_NAME_LIST": {
+                "AV_TRAVEL_APP": "av_travel_app"
+            }
+        },
+
+        "mySqlConnString" : {
+            "HOST": "127.0.0.1",
+            "USER": "root",
+            "PASSWORD": "root",
+
+            "pool": {
+			    "MAX": 10,       
+			    "MIN": 2,        
+			    "ACQUIRE": 30000,
+			    "IDLE": 10000
+            }
+    	}
+    },
+
+    "payment":{},
+
+    "app_type": {
+        "travel": 1,
+        "ecomerce": 0,
+        "food": 0,
+        "home": 0
+    },
+
+    "service":{
+        "travel": 1,
+        "ecomerce": 0,
+        "food": 0,
+        "home": 0
+    },
+
+    "error_msg":{
+      "payment":{
+        "no_gate_way":0,
+        "error":1
+      }
+    },
+
+    "success": {
+        "notification": {
+            "enable":2,
+            "disable": 3
+        }
+    },
+
+    "EmailCredentials": {
+        "email": "",
+        "password": ""
+    },
+    
+    "TwilioCredentials": {
+        "Account_SID": "",
+        "authToken": ""
+    },
+
+    "smtp": {
+        "from_email_key": "from_email",
+        "password_key": "password",
+        "smptp_service_key": "smtp_service_name"
+    },
+
+    "PushNotificationSettings":{
+      "FCMkeySupplier":"",
+      "FCMkeyBranch":"",
+      "GCMkey":"",
+      "pemFile":"",
+      "iosGateway":""
+    },
+
+    "google_keys" : {
+      "google_map_key":""
+    }
+}

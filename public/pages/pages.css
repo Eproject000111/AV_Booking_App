@@ -1,0 +1,13 @@
+body { 
+    overflow: hidden; 
+}
+.sidebar { 
+    width: 250px; 
+    height: 100vh; 
+    background: #343a40 !important; 
+    color: white; 
+}
+.content { flex: 1; 
+    padding: 20px; 
+    overflow-y: auto; 
+}

@@ -1,0 +1,38 @@
+.dropdown-menu{
+    left: unset !important;
+    right: 0px;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 50px auto;
+    max-width: 960px;
+    padding: 0 20px;
+}
+
+.contact h4 {
+    margin-top: 0;
+}
+
+.contact p {
+    margin-bottom: 0;
+}
+
+.social-media {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.social-media a {
+    color: #0077c0;
+    font-size: 24px;
+    margin: 0 10px;
+}
+
+.social-media a:hover {
+    color: #ffd700;
+}

@@ -1,0 +1,16 @@
+.login-container{
+    width: 450px; 
+    height: 450px;
+    border-radius: 8px;
+    background-color: rgb(226, 221, 221);
+}
+
+input{
+    border-radius: 12px;
+    border-color: rgb(226, 221, 221);
+    height: 50px;
+}
+
+button{
+    border-radius: 12px !important;
+}
